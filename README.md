@@ -38,7 +38,3 @@ Tiga skenario serangan dijalankan terhadap Target Node dalam kondisi **Baseline 
 2. **Kelemahan Enkripsi Transport MQTT.** Meskipun broker Mosquitto menolak seluruh upaya koneksi tanpa otorisasi, hasil analisis paket jaringan pada Wireshark (`eth1`) di Security Onion menunjukkan bahwa MQTT berjalan tanpa enkripsi TLS, sehingga username dan password pada paket `Connect Command` tampak jelas secara *cleartext* di *packet bytes*
 
 **Kesimpulan:** Postur hardening pada lapisan sistem operasi, jaringan, dan broker berhasil menutup celah akses tidak sah pada ketiga skenario uji. Rekomendasi penguatan lanjutan difokuskan pada penerapan enkripsi TLS pada protokol MQTT untuk mencegah kebocoran kredensial secara *cleartext* saat melintasi jaringan.
-
----
-
-## Struktur Repositori
